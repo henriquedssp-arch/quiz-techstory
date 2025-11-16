@@ -1,0 +1,30 @@
+body{
+  background-color: linear-gradient(135deg, #2563eb, #14b8a6);;
+}
+
+
+
+.titulo{
+    text-align: left;
+    padding: 100px 640px;
+}
+
+.dif{
+   text-align: center;
+    padding: 20px 20px; 
+}
+
+.fac{
+  text-align: center;
+    padding: 20px 20px; 
+}  
+
+.med{
+    text-align: center;
+    padding: 20px 20px;
+}
+
+.df{
+  text-align: center;
+    padding: 20px 20px;  
+}
